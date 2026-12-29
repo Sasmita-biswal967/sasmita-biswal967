@@ -1,8 +1,8 @@
-
 <div align="center">
 
-<!-- HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:0891B2&height=220&section=header&text=Sasmita%20Biswal&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=AI%2FML%20Engineer%20%7C%20Cloud%20%26%20DevOps%20%7C%20Software%20Developer&descAlignY=58&descSize=16" width="100%"/>
+<img src="./profile-3d-contrib/profile-night-rainbow.svg"
+     alt="3D GitHub Contribution Graph - Night Rainbow"
+     width="100%"/>
 
 <a href="https://sasmitap.vercel.app">
   <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-38BDF8?style=for-the-badge&logo=vercel&logoColor=white"/>
