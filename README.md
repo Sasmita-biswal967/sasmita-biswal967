@@ -8,9 +8,9 @@
 
 # Sasmita Biswal
 
-### AI/ML Engineer | Cloud & DevOps Enthusiast | Software Developer
+### AI/ML Engineer | Cloud & DevOps Engineer | Software Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=70A5FD&center=true&vCenter=true&width=700&lines=Building+Intelligent+AI+Applications;Exploring+Agentic+AI+%26+LLMs;Learning+Cloud+%26+DevOps;Turning+Ideas+Into+Working+Solutions" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Welcome+to+my+GitHub+Profile!;AI%2FML+%7C+Cloud+%26+DevOps;Exploring+Agentic+AI,+RAG+%26+LLM;Engineering+Intelligent+%26+Scalable+Solutions;Learning+%7C+Brainstorming+%7C+Building+%7C+Innovating" alt="Typing SVG"/>
 
 <br/>
 
@@ -24,10 +24,6 @@
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
 <br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Sasmita-biswal967&label=PROFILE+VIEWS&color=7AA2F7&style=for-the-badge" alt="Profile Views"/>
-<img src="https://img.shields.io/github/followers/Sasmita-biswal967?label=FOLLOWERS&style=for-the-badge&color=9ECE6A&logo=github" alt="GitHub Followers"/>
-<img src="https://img.shields.io/github/stars/Sasmita-biswal967/Sasmita-biswal967?label=PROFILE+REPO+STARS&style=for-the-badge&color=E0AF68&logo=github" alt="Profile Repository Stars"/>
 
 </div>
 
@@ -61,7 +57,7 @@ I enjoy combining intelligent systems with practical software engineering to bui
 <tr>
 <th align="center">🤖 Artificial Intelligence</th>
 <th align="center">☁️ Cloud & DevOps</th>
-<th align="center">💻 Software Engineering</th>
+<th align="center">💻 Software Development</th>
 </tr>
 <tr>
 <td align="center">
@@ -74,39 +70,45 @@ NLP & Computer Vision
 
 Generative AI
 
-Model Evaluation
-
 Prompt Engineering
+
+Machine Learing
+
+Deep Learning
 
 </td>
 <td align="center">
 
 AWS & Cloud Infrastructure
 
+Version Control 
+
+Linux & Bash
+
 Docker & Kubernetes
 
-Terraform & IaC
+Terraform & Ansible
 
 CI/CD Automation
 
-Linux & Monitoring
-
-MLOps Fundamentals
+MLOps & DevSecOps
 
 </td>
 <td align="center">
 
 Data Structures & Algorithms
 
-C++ & Java
-
 Object-Oriented Programming
 
-API Development
+Backend Development
 
-Database Management
+CS Fundamentals
 
-Problem Solving
+System Design
+
+Software Testing
+
+Programming
 
 </td>
 </tr>
@@ -144,7 +146,7 @@ Problem Solving
 
 ### Cloud, DevOps & Infrastructure
 
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,jenkins,prometheus,grafana,linux&theme=dark" alt="Cloud and DevOps"/>
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,jenkins,prometheus,grafana,ansible,linux&theme=dark" alt="Cloud and DevOps"/>
 
 ### Backend, Databases & Developer Tools
 
@@ -154,54 +156,16 @@ Problem Solving
 
 ---
 
-## 🎯 Current Focus & Goals
+## 📚 Learning & Development
 
 | Area                    | Focus                                                            |
 | ----------------------- | ---------------------------------------------------------------- |
 | Artificial Intelligence | Agentic workflows, LLM applications, RAG and evaluation          |
 | Cloud Engineering       | AWS, infrastructure provisioning and cloud services              |
-| DevOps                  | Docker, Kubernetes, Terraform and CI/CD                          |
-| Software Development    | DSA, OOP, APIs and problem-solving                               |
+| DevOps                  | Docker, Kubernetes, IaC, CI/CD, Monitoring, Automation           |
+| Software Development    | DSA, OOP, Rest APIs and problem-solving                          |
 | Security                | Secure application development and infrastructure fundamentals   |
 | Professional Growth     | Building practical projects and strengthening engineering skills |
-
----
-
-## 📚 Learning & Development
-
-<details>
-<summary><b>🤖 AI & Machine Learning</b></summary>
-
-- Large Language Models and Generative AI.
-- Retrieval-Augmented Generation.
-- Agentic AI architectures and Model Context Protocol.
-- Natural Language Processing and Computer Vision.
-- Model evaluation, optimization and deployment.
-
-</details>
-
-<details>
-<summary><b>☁️ Cloud & DevOps</b></summary>
-
-- AWS cloud services and infrastructure.
-- Docker containerization and Kubernetes orchestration.
-- Terraform and Infrastructure as Code.
-- Jenkins and CI/CD pipelines.
-- Prometheus and Grafana monitoring.
-- Linux administration and troubleshooting.
-
-</details>
-
-<details>
-<summary><b>💻 Software Engineering</b></summary>
-
-- Data Structures and Algorithms.
-- Object-Oriented Programming.
-- Backend development and REST APIs.
-- SQL and database management.
-- Agile methodologies and SDLC.
-
-</details>
 
 ---
 
@@ -222,7 +186,7 @@ Problem Solving
 
 | Achievement                            | Issuing Organization |
 | -------------------------------------- | -------------------- |
-| GATE Qualified                         | GATE                 |
+| GATE DA Qualified                      | GATE                 |
 | Introduction to Machine Learning       | NPTEL                |
 | Machine Learning Made Easy             | LPU                  |
 | Problem Solving (Basic)                | HackerRank           |
@@ -230,42 +194,6 @@ Problem Solving
 | Networking Certification               | Coursera             |
 | Introduction to Cloud 101              | AWS Educate          |
 | Cloud Quest: Cloud Practitioner        | AWS                  |
-
----
-
-## 💻 Coding & Problem Solving
-
-<div align="center">
-
-### Codolio
-
-<a href="https://codolio.com/profile/Sasmita205">
-&#x20; <img src="https://img.shields.io/badge/Codolio-Explore%20Profile-7B61FF?style=for-the-badge" alt="Codolio Profile"/>
-</a>
-
-| Metric                 | Achievement |
-| :--------------------- | ----------: |
-| Total Questions Solved |     **404** |
-| DSA Questions          |     **259** |
-| Easy                   |     **112** |
-| Medium                 |     **134** |
-| Hard                   |      **13** |
-| Active Days            |     **105** |
-| Maximum Streak         | **11 Days** |
-
-### Other Coding Platforms
-
-<a href="https://leetcode.com/u/Sasmita_biswal02/">
-&#x20; <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-</a>
-<a href="https://www.codechef.com/users/jddylqsi">
-&#x20; <img src="https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
-</a>
-<a href="https://www.kaggle.com/sasmitabiswal05">
-&#x20; <img src="https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
-</a>
-
-</div>
 
 ---
 
@@ -288,10 +216,6 @@ Problem Solving
 <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=Sasmita-biswal967&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
 
 <br/><br/>
-
-<a href="https://github.com/Sasmita-biswal967?tab=repositories">
-  <img src="https://img.shields.io/github/languages/count/Sasmita-biswal967/Sasmita-biswal967?style=for-the-badge&label=Languages%20Used&color=BB9AF7" alt="Languages Used"/>
-</a>
 
 </div>
 
@@ -336,33 +260,21 @@ Every commit, experiment and challenge is another step forward in my engineering
 <div align="center">
 
 <a href="https://sasmitap.vercel.app">   <img src="https://img.shields.io/badge/Portfolio-Explore%20My%20Work-7AA2F7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/> </a>
-
 <a href="https://github.com/Sasmita-biswal967">
 &#x20; <img src="https://img.shields.io/badge/GitHub-Follow%20My%20Journey-242938?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
-
+<br/><br/>
 <a href="https://www.linkedin.com/in/sasmita-biswal-5aa195294/">
-&#x20; <img src="[https://img.shields.io/badge/LinkedIn-Let](https://img.shields.io/badge/LinkedIn-Let)'s%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-
-<br/><br/>
-
+&#x20; <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://codolio.com/profile/Sasmita205">
-&#x20; <img src="https://img.shields.io/badge/Codolio-Coding%20Progress-7B61FF?style=for-the-badge" alt="Codolio"/>
-</a>
-
-<a href="https://www.kaggle.com/sasmitabiswal05">   <img src="https://img.shields.io/badge/Kaggle-Data%20Science%20Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/> </a>
-
-<a href="https://www.codechef.com/users/jddylqsi">   <img src="https://img.shields.io/badge/CodeChef-Competitive%20Programming-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/> </a>
-
-<a href="https://leetcode.com/u/Sasmita_biswal02/">   <img src="https://img.shields.io/badge/LeetCode-Problem%20Solving-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/> </a>
-
+&#x20; <img src="https://img.shields.io/badge/Codolio-Coding%20Progress-7B61FF?style=for-the-badge" alt="Codolio"/></a>
+<a href="https://www.kaggle.com/sasmitabiswal05">   <img src="https://img.shields.io/badge/Kaggle-Explore-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/> </a>
 <br/><br/>
-
+<a href="https://www.codechef.com/users/jddylqsi">   <img src="https://img.shields.io/badge/CodeChef-Competitive%20Programming-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/> </a>
+<a href="https://leetcode.com/u/Sasmita_biswal02/">   <img src="https://img.shields.io/badge/LeetCode-Problem%20Solving-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/> </a>
+<br/><br/>
 ### ✨ Learning continuously. Building intelligently. Engineering the future.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,50:414868,100:7AA2F7&height=120&section=footer" width="100%" alt="Footer"/>
 
 </div>
-
-
