@@ -311,7 +311,7 @@ Every commit, experiment and challenge is another step forward in my engineering
 
 \<div align="center">
 
-\<img src="[https://raw.githubusercontent.com/Sasmita-biswal967/Sasmita-biswal967/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Sasmita-biswal967/Sasmita-biswal967/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="GitHub Contribution Snake"/>
+\<img src="https://raw.githubusercontent.com/Sasmita-biswal967/sasmita-biswal967/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
 
 \</div>
 
