@@ -1,265 +1,354 @@
-<div align="center">
+&#x20;\<div align="center">
 
-<img src="./profile-3d-contrib/profile-night-rainbow.svg"
-     alt="3D GitHub Contribution Graph - Night Rainbow"
-     width="100%"/>
+\<!-- ═══════════════ 3D CONTRIBUTION GRAPH ═══════════════ -->
 
-<a href="https://sasmitap.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-38BDF8?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://github.com/Sasmita-biswal967">
-  <img src="https://img.shields.io/badge/GitHub-Explore%20Repositories-181717?style=for-the-badge&logo=github"/>
-</a>
-<a href="https://leetcode.com/u/Sasmita_biswal02/">
-  <img src="https://img.shields.io/badge/LeetCode-200%2B%20DSA%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
+\<img src="./profile-3d-contrib/profile-night-rainbow\.svg" width="100%" alt="3D Night Rainbow Contribution Graph"/>
 
-<br/>
+\<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Building+Intelligent+AI+Applications;Exploring+Agentic+AI+%26+Large+Language+Models;Engineering+Cloud+%26+DevOps+Solutions;Turning+Complex+Problems+Into+Practical+Solutions" alt="Typing introduction"/>
+# Sasmita Biswal
 
-<br/>
+### AI/ML Engineer | Cloud & DevOps Enthusiast | Software Developer
 
-![Profile Views](https://komarev.com/ghpvc/?username=Sasmita-biswal967&label=PROFILE+VIEWS&color=0891B2&style=flat-square)
-![GitHub followers](https://img.shields.io/github/followers/Sasmita-biswal967?label=FOLLOWERS&style=flat-square&color=6366F1)
-![GitHub User's stars](https://img.shields.io/github/stars/Sasmita-biswal967?affiliations=OWNER%2CCOLLABORATOR&label=STARS&style=flat-square&color=EAB308)
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=70A5FD&center=true&vCenter=true&width=700&lines=Building+Intelligent+AI+Applications;Exploring+Agentic+AI+%26+LLMs;Learning+Cloud+%26+DevOps;Turning+Ideas+Into+Working+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=21\&pause=1000\&color=70A5FD\&center=true\&vCenter=true\&width=700\&lines=Building+Intelligent+AI+Applications;Exploring+Agentic+AI+%26+LLMs;Learning+Cloud+%26+DevOps;Turning+Ideas+Into+Working+Solutions)" alt="Typing SVG"/>
 
-</div>
+\<br/>
 
----
+\<a href="[https://sasmitap.vercel.app](https://sasmitap.vercel.app)">
+&#x20; \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-7AA2F7?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-7AA2F7?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio"/>
+\</a>
+\<a href="[https://github.com/Sasmita-biswal967](https://github.com/Sasmita-biswal967)">
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-242938?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow%20Me-242938?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
+\</a>
+\<a href="[https://www.linkedin.com/in/sasmita-biswal-5aa195294/](https://www.linkedin.com/in/sasmita-biswal-5aa195294/)">
+&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
+\</a>
 
-## 👩‍💻 About Me
+\<br/>\<br/>
 
-Hi! I'm **Sasmita Biswal**, a Computer Science Engineering student specializing in **Artificial Intelligence and Machine Learning**, with minors in **Cloud & DevOps and Cybersecurity**.
+\<img src="[https://komarev.com/ghpvc/?username=Sasmita-biswal967&label=PROFILE+VIEWS&color=7AA2F7&style=for-the-badge](https://komarev.com/ghpvc/?username=Sasmita-biswal967\&label=PROFILE+VIEWS\&color=7AA2F7\&style=for-the-badge)" alt="Profile Views"/>
+\<img src="[https://img.shields.io/github/followers/Sasmita-biswal967?label=FOLLOWERS&style=for-the-badge&color=9ECE6A&logo=github](https://img.shields.io/github/followers/Sasmita-biswal967?label=FOLLOWERS\&style=for-the-badge\&color=9ECE6A\&logo=github)" alt="GitHub Followers"/>
+\<img src="[https://img.shields.io/github/stars/Sasmita-biswal967/Sasmita-biswal967?label=PROFILE+REPO+STARS&style=for-the-badge&color=E0AF68&logo=github](https://img.shields.io/github/stars/Sasmita-biswal967/Sasmita-biswal967?label=PROFILE+REPO+STARS\&style=for-the-badge\&color=E0AF68\&logo=github)" alt="Profile Repository Stars"/>
 
-I enjoy building intelligent applications, exploring emerging AI technologies, and developing reliable software systems.
-
-- 🤖 Exploring Agentic AI, LLMs, RAG and Generative AI.
-- ☁️ Learning cloud infrastructure, automation and DevOps engineering.
-- 💻 Practicing Data Structures and Algorithms with C++, Java and Python.
-- 🔍 Interested in MLOps, AIOps, scalable systems and intelligent automation.
-- 🚀 Building practical projects that connect AI with real-world applications.
-- 📚 Continuously learning through engineering projects and problem-solving.
-
-**My engineering philosophy:** Build, experiment, automate, evaluate and improve.
+\</div>
 
 ---
 
-## 🧰 Technical Skills
+## 👨‍💻 About Me
+
+I'm a Computer Science Engineering student specializing in **Artificial Intelligence and Machine Learning**, with minors in **Cloud & DevOps and Cybersecurity**.
+
+I enjoy combining intelligent systems with practical software engineering to build useful, scalable, and reliable applications.
+
+- 🤖 Exploring Agentic AI, LLMs, RAG, NLP and Computer Vision.
+- ☁️ Developing skills in AWS, Cloud Infrastructure and DevOps automation.
+- 💻 Strengthening Data Structures, Algorithms and software engineering fundamentals.
+- 🔐 Interested in secure systems, infrastructure and application development.
+- 🎓 GATE Qualified.
+- 🚀 Focused on continuous learning and engineering real-world solutions.
+
+---
+
+## ⚡ Engineering Focus
+
+\<table>
+\<tr>
+\<th align="center">🤖 Artificial Intelligence\</th>
+\<th align="center">☁️ Cloud & DevOps\</th>
+\<th align="center">💻 Software Engineering\</th>
+\</tr>
+\<tr>
+\<td align="center">
+
+Agentic AI
+
+LLMs & RAG
+
+NLP & Computer Vision
+
+Generative AI
+
+Model Evaluation
+
+Prompt Engineering
+
+\</td>
+\<td align="center">
+
+AWS & Cloud Infrastructure
+
+Docker & Kubernetes
+
+Terraform & IaC
+
+CI/CD Automation
+
+Linux & Monitoring
+
+MLOps Fundamentals
+
+\</td>
+\<td align="center">
+
+Data Structures & Algorithms
+
+C++ & Java
+
+Object-Oriented Programming
+
+API Development
+
+Database Management
+
+Problem Solving
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+## 🧠 Technical Arsenal
+
+\<div align="center">
 
 ### Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,cpp,java,mysql&theme=dark"/>
-</p>
+\<img src="[https://skillicons.dev/icons?i=cpp,java,python,mysql&theme=dark](https://skillicons.dev/icons?i=cpp,java,python,mysql\&theme=dark)" alt="Programming Languages"/>
 
-### AI / ML / Data Science
+### AI, Machine Learning & Data Science
 
-<p>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark"/>
-</p>
+\<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark](https://skillicons.dev/icons?i=pytorch,tensorflow,opencv\&theme=dark)" alt="AI and ML Tools"/>
 
-`NumPy` · `Pandas` · `XGBoost` · `NLTK` · `Computer Vision` · `NLP`
+\<br/>
 
-### Generative AI & Agentic Systems
+\<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge](https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/NLTK-154F3C?style=for-the-badge](https://img.shields.io/badge/NLTK-154F3C?style=for-the-badge)"/>
 
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi&theme=dark"/>
-</p>
+\<br/>
 
-`LLMs` · `Gemini` · `RAG` · `BM25` · `Agentic AI` · `MCP` · `Prompt Engineering` · `Vector Retrieval`
+\<img src="[https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/Agentic_AI-6A5ACD?style=for-the-badge](https://img.shields.io/badge/Agentic_AI-6A5ACD?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/RAG-008080?style=for-the-badge](https://img.shields.io/badge/RAG-008080?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/MCP-444444?style=for-the-badge](https://img.shields.io/badge/MCP-444444?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/LLMs-412991?style=for-the-badge](https://img.shields.io/badge/LLMs-412991?style=for-the-badge)"/>
 
 ### Cloud, DevOps & Infrastructure
 
-<p>
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,jenkins,prometheus,grafana,linux&theme=dark"/>
-</p>
+\<img src="[https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,jenkins,prometheus,grafana,linux&theme=dark](https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,jenkins,prometheus,grafana,linux\&theme=dark)" alt="Cloud and DevOps"/>
 
-`CI/CD` · `Infrastructure as Code` · `Cloud Automation` · `Monitoring` · `MLOps`
+### Backend, Databases & Developer Tools
 
-### Databases, Development & Tools
+\<img src="[https://skillicons.dev/icons?i=fastapi,flask,postgres,mysql,git,github,vscode,postman&theme=dark](https://skillicons.dev/icons?i=fastapi,flask,postgres,mysql,git,github,vscode,postman\&theme=dark)" alt="Backend and Developer Tools"/>
 
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,git,github,vscode,postman&theme=dark"/>
-</p>
-
-`REST APIs` · `Agile` · `SDLC` · `Jira` · `Technical Documentation`
+\</div>
 
 ---
 
-## 🚀 Featured Projects
+## 🎯 Current Focus & Goals
 
-### 01. Twiggy Genie — Agentic AI Food Ordering Assistant
-
-<a href="https://github.com/Sasmita-biswal967/twiggy-genie">
-  <img src="https://img.shields.io/badge/Repository-Explore%20Project-38BDF8?style=for-the-badge&logo=github"/>
-</a>
-<a href="https://twiggy-genie-aspivio.vercel.app">
-  <img src="https://img.shields.io/badge/Live%20Application-Visit-10B981?style=for-the-badge&logo=vercel"/>
-</a>
-
-An AI-powered restaurant discovery and food ordering platform that uses an agentic workflow to understand user preferences and perform structured food-ordering operations.
-
-**Tech Stack:** Python · FastAPI · Gemini · MCP · PostgreSQL · Next.js · React
-
-**Key Engineering Contributions:**
-- Developed an agentic food-ordering workflow using Gemini and MCP.
-- Implemented restaurant discovery and preference-aware dish recommendations.
-- Built cart management and multi-turn cart modification workflows.
-- Implemented secure, authenticated MCP tool access.
-- Added checkout preview and time-limited confirmation IDs.
-- Designed guardrails for dietary preferences, allergies, budget limits and restaurant availability.
-- Built backend APIs and connected the frontend to the deployed service.
-
-**Highlights:** Tool-based AI interaction · Secure checkout · Safety guardrails · Full-stack integration.
+| Area                    | Focus                                                            |
+| ----------------------- | ---------------------------------------------------------------- |
+| Artificial Intelligence | Agentic workflows, LLM applications, RAG and evaluation          |
+| Cloud Engineering       | AWS, infrastructure provisioning and cloud services              |
+| DevOps                  | Docker, Kubernetes, Terraform and CI/CD                          |
+| Software Development    | DSA, OOP, APIs and problem-solving                               |
+| Security                | Secure application development and infrastructure fundamentals   |
+| Professional Growth     | Building practical projects and strengthening engineering skills |
 
 ---
 
-### 02. Wagon Number Detection & Container ID Recognition
+## 📚 Learning & Development
 
-<a href="https://github.com/Sasmita-biswal967/Wagon-Number-Detection-And-Container-ID-Recognition">
-  <img src="https://img.shields.io/badge/Repository-Explore%20Project-38BDF8?style=for-the-badge&logo=github"/>
-</a>
+\<details>
+\<summary>\<b>🤖 AI & Machine Learning\</b>\</summary>
 
-A computer vision system designed to detect railway wagon numbers and recognize freight container identifiers.
+- Large Language Models and Generative AI.
+- Retrieval-Augmented Generation.
+- Agentic AI architectures and Model Context Protocol.
+- Natural Language Processing and Computer Vision.
+- Model evaluation, optimization and deployment.
 
-**Tech Stack:** Python · YOLO · OCR · CRNN · OpenCV
+\</details>
 
-**Key Engineering Contributions:**
-- Worked on object detection and identifier recognition workflows.
-- Combined deep-learning-based detection with OCR techniques.
-- Worked with separate wagon and container recognition pipelines.
-- Evaluated detection performance using mAP metrics.
+\<details>
+\<summary>\<b>☁️ Cloud & DevOps\</b>\</summary>
 
-**Reported project metrics:**
-- Freight detection mAP@50: 0.947.
-- Container detection mAP@50–95: 0.886.
+- AWS cloud services and infrastructure.
+- Docker containerization and Kubernetes orchestration.
+- Terraform and Infrastructure as Code.
+- Jenkins and CI/CD pipelines.
+- Prometheus and Grafana monitoring.
+- Linux administration and troubleshooting.
+
+\</details>
+
+\<details>
+\<summary>\<b>💻 Software Engineering\</b>\</summary>
+
+- Data Structures and Algorithms.
+- Object-Oriented Programming.
+- Backend development and REST APIs.
+- SQL and database management.
+- Agile methodologies and SDLC.
+
+\</details>
 
 ---
 
-### 03. Offline Agentic AI Document Assistant
+## 🏅 Certifications & Achievements
 
-An offline-first document question-answering workbench designed to provide secure, locally processed document retrieval and contextual answers.
+\<div align="center">
 
-**Tech Stack:** Python · Streamlit · Ollama · Qwen 2.5 · BM25 · SQLite · PyTorch
+### AWS Learning Badges
 
-**Key Engineering Contributions:**
-- Built an offline document QA workflow.
-- Integrated locally running language models using Ollama.
-- Implemented BM25-based retrieval for relevant document context.
-- Used SQLite for supporting application data.
-- Focused on reducing dependency on external AI APIs.
+\<a href="[https://www.credly.com/](https://www.credly.com/)">
+&#x20; \<img src="[https://images.credly.com/size/220x220/images/30816e43-2550-4e1c-be22-3f03c5573bb9/blob](https://images.credly.com/size/220x220/images/30816e43-2550-4e1c-be22-3f03c5573bb9/blob)" width="130" alt="AWS Cloud Quest Cloud Practitioner"/>
+\</a>
+\<a href="[https://www.credly.com/](https://www.credly.com/)">
+&#x20; \<img src="[https://images.credly.com/size/160x160/images/e51a8579-188d-4363-8ed1-12ad164ef57b/blob](https://images.credly.com/size/160x160/images/e51a8579-188d-4363-8ed1-12ad164ef57b/blob)" width="130" alt="AWS Educate Introduction to Cloud 101"/>
+\</a>
+
+\</div>
+
+| Achievement                            | Issuing Organization |
+| -------------------------------------- | -------------------- |
+| GATE Qualified                         | GATE                 |
+| Introduction to Machine Learning       | NPTEL                |
+| Machine Learning Made Easy             | LPU                  |
+| Problem Solving (Basic)                | HackerRank           |
+| Software Engineer Intern Certification | HackerRank           |
+| Networking Certification               | Coursera             |
+| Introduction to Cloud 101              | AWS Educate          |
+| Cloud Quest: Cloud Practitioner        | AWS                  |
 
 ---
 
-### 04. AI Interview Simulator
+## 💻 Coding & Problem Solving
 
-<a href="https://github.com/Ashu-Arudia/Interview_Prep_backend">
-  <img src="https://img.shields.io/badge/Repository-Explore%20Project-38BDF8?style=for-the-badge&logo=github"/>
-</a>
+\<div align="center">
 
-An AI-based interview preparation project combining NLP and machine learning to support interview question evaluation.
+### Codolio
 
-**Tech Stack:** Python · MPNet · NLP · XGBoost · FastAPI
+\<a href="[https://codolio.com/profile/Sasmita205](https://codolio.com/profile/Sasmita205)">
+&#x20; \<img src="[https://img.shields.io/badge/Codolio-Explore%20Profile-7B61FF?style=for-the-badge](https://img.shields.io/badge/Codolio-Explore%20Profile-7B61FF?style=for-the-badge)" alt="Codolio Profile"/>
+\</a>
 
-**My Contribution:**
-- Focused on the NLP component of the project.
-- Worked with MPNet-based semantic representations.
-- Implemented heuristic-based evaluation logic.
-- Contributed to the machine-learning evaluation workflow.
+| Metric                 | Achievement |
+| :--------------------- | ----------: |
+| Total Questions Solved |     **404** |
+| DSA Questions          |     **259** |
+| Easy                   |     **112** |
+| Medium                 |     **134** |
+| Hard                   |      **13** |
+| Active Days            |     **105** |
+| Maximum Streak         | **11 Days** |
+
+### Other Coding Platforms
+
+\<a href="[https://leetcode.com/u/Sasmita_biswal02/](https://leetcode.com/u/Sasmita_biswal02/)">
+&#x20; \<img src="[https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode"/>
+\</a>
+\<a href="[https://www.codechef.com/users/jddylqsi](https://www.codechef.com/users/jddylqsi)">
+&#x20; \<img src="[https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white](https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge\&logo=codechef\&logoColor=white)" alt="CodeChef"/>
+\</a>
+\<a href="[https://www.kaggle.com/sasmitabiswal05](https://www.kaggle.com/sasmitabiswal05)">
+&#x20; \<img src="[https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white](https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge\&logo=kaggle\&logoColor=white)" alt="Kaggle"/>
+\</a>
+
+\</div>
 
 ---
 
 ## 📊 GitHub Analytics
 
-<div align="center">
+\<div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sasmita-biswal967&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics"/>
+\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Sasmita-biswal967&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Sasmita-biswal967\&show_icons=true\&include_all_commits=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sasmita-biswal967&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages"/>
+\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sasmita-biswal967&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Sasmita-biswal967\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages"/>
 
-<br/><br/>
+\<br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Sasmita-biswal967&theme=tokyonight&hide_border=true&mode=weekly" alt="GitHub contribution streak"/>
+\<img width="70%" src="[https://github-readme-streak-stats.herokuapp.com/?user=Sasmita-biswal967&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Sasmita-biswal967\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak"/>
 
-</div>
+\<br/>
+
+\<img width="90%" src="[https://github-profile-trophy.vercel.app/?username=Sasmita-biswal967&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=Sasmita-biswal967\&theme=tokyonight\&no-frame=true\&no-bg=true\&row=1\&column=6)" alt="GitHub Trophies"/>
+
+\</div>
+
+---
+
+## 📈 Development Activity
+
+\<div align="center">
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Sasmita-biswal967&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=Sasmita-biswal967\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" alt="GitHub Activity Graph"/>
+
+\</div>
 
 ---
 
-## 📈 Contribution Activity
+## 🌈 Contribution Journey
 
-<div align="center">
+\<div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sasmita-biswal967&bg_color=0d1117&color=38bdf8&line=6366f1&point=ffffff&area=true&hide_border=true&custom_title=My%20GitHub%20Contribution%20Activity" alt="GitHub activity graph"/>
+**Consistency • Curiosity • Learning • Building • Improving**
 
-</div>
+Every commit, experiment and challenge is another step forward in my engineering journey.
+
+\</div>
 
 ---
+
+\<!-- ═══════════════ CONTRIBUTION SNAKE ═══════════════ -->
 
 ## 🐍 Contribution Snake
 
-<div align="center">
+\<div align="center">
 
-<img src="https://raw.githubusercontent.com/Sasmita-biswal967/Sasmita-biswal967/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake"/>
+\<img src="[https://raw.githubusercontent.com/Sasmita-biswal967/Sasmita-biswal967/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Sasmita-biswal967/Sasmita-biswal967/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="GitHub Contribution Snake"/>
 
-</div>
-
----
-
-## 🎓 Certifications & Achievements
-
-- **GATE:** Qualified GATE.
-- **NPTEL:** Introduction to Machine Learning.
-- **LPU:** Machine Learning Made Easy.
-- **HackerRank:** Problem Solving (Basic).
-- **HackerRank:** Software Engineer Intern certification.
-- **Coursera:** Networking certification.
-- **DSA:** Practicing and solving 200+ coding problems.
+\</div>
 
 ---
 
-## 💡 Currently Exploring
+## 🤝 Connect & Explore
 
-| Area | Learning Focus |
-|---|---|
-| Artificial Intelligence | Agentic AI, LLMs, RAG, NLP |
-| Machine Learning | Model evaluation, XGBoost, Computer Vision |
-| Cloud | AWS, infrastructure provisioning |
-| DevOps | Docker, Kubernetes, Terraform, Jenkins |
-| Software Engineering | DSA, APIs, system design |
-| Security | Secure application development, authentication |
+\<div align="center">
 
----
+\<a href="[https://sasmitap.vercel.app](https://sasmitap.vercel.app)">   \<img src="[https://img.shields.io/badge/Portfolio-Explore%20My%20Work-7AA2F7?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Explore%20My%20Work-7AA2F7?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio"/> \</a>
 
-## 🤝 Connect With Me
+\<a href="[https://github.com/Sasmita-biswal967](https://github.com/Sasmita-biswal967)">
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-Follow%20My%20Journey-242938?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow%20My%20Journey-242938?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
+\</a>
 
-<div align="center">
+\<a href="[https://www.linkedin.com/in/sasmita-biswal-5aa195294/](https://www.linkedin.com/in/sasmita-biswal-5aa195294/)">
+&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Let](https://img.shields.io/badge/LinkedIn-Let)'s%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+\</a>
 
-<a href="https://sasmitap.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://github.com/Sasmita-biswal967">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://leetcode.com/u/Sasmita_biswal02/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
+\<br/>\<br/>
 
-<!-- Replace with your actual LinkedIn URL and professional email -->
+\<a href="[https://codolio.com/profile/Sasmita205](https://codolio.com/profile/Sasmita205)">
+&#x20; \<img src="[https://img.shields.io/badge/Codolio-Coding%20Progress-7B61FF?style=for-the-badge](https://img.shields.io/badge/Codolio-Coding%20Progress-7B61FF?style=for-the-badge)" alt="Codolio"/>
+\</a>
 
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+\<a href="[https://www.kaggle.com/sasmitabiswal05](https://www.kaggle.com/sasmitabiswal05)">   \<img src="[https://img.shields.io/badge/Kaggle-Data%20Science%20Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white](https://img.shields.io/badge/Kaggle-Data%20Science%20Profile-20BEFF?style=for-the-badge\&logo=kaggle\&logoColor=white)" alt="Kaggle"/> \</a>
 
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+\<a href="[https://www.codechef.com/users/jddylqsi](https://www.codechef.com/users/jddylqsi)">   \<img src="[https://img.shields.io/badge/CodeChef-Competitive%20Programming-5B4638?style=for-the-badge&logo=codechef&logoColor=white](https://img.shields.io/badge/CodeChef-Competitive%20Programming-5B4638?style=for-the-badge\&logo=codechef\&logoColor=white)" alt="CodeChef"/> \</a>
 
-<br/><br/>
+\<a href="[https://leetcode.com/u/Sasmita_biswal02/](https://leetcode.com/u/Sasmita_biswal02/)">   \<img src="[https://img.shields.io/badge/LeetCode-Problem%20Solving-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Problem%20Solving-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode"/> \</a>
 
-### "Curiosity drives innovation. Consistency builds engineering excellence."
+\<br/>\<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:312E81,100:0F172A&height=120&section=footer" width="100%"/>
+### ✨ Learning continuously. Building intelligently. Engineering the future.
 
-</div>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,50:414868,100:7AA2F7&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:1A1B27,50:414868,100:7AA2F7\&height=120\&section=footer)" width="100%" alt="Footer"/>
+
+\</div>
+
 
