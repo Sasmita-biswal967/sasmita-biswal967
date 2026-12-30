@@ -162,29 +162,22 @@ Programming
 
 ## 📚 Learning & Development
 
-| Area                    | Focus                                                            |
-| ----------------------- | ---------------------------------------------------------------- |
-| Artificial Intelligence | Agentic workflows, LLM applications, RAG and evaluation          |
-| Cloud Engineering       | AWS, infrastructure provisioning and cloud services              |
-| DevOps                  | Docker, Kubernetes, IaC, CI/CD, Monitoring, Automation           |
 <div align="center">
 
 <table align="center">
 <thead>
 <tr>
-<th align="center">Software Development</th>
-<th align="center">DSA, OOP, Rest APIs and problem-solving</th>
+<th align="center">Area</th>
+<th align="center">Focus</th>
 </tr>
 </thead>
 <tbody>
-<tr>
-<td align="center">Security</td>
-<td align="center">Secure application development and infrastructure fundamentals</td>
-</tr>
-<tr>
-<td align="center">Professional Growth</td>
-<td align="center">Building practical projects and strengthening engineering skills</td>
-</tr>
+<tr><td align="center">Artificial Intelligence</td><td align="center">Agentic workflows, LLM applications, RAG and evaluation</td></tr>
+<tr><td align="center">Cloud Engineering</td><td align="center">AWS, infrastructure provisioning and cloud services</td></tr>
+<tr><td align="center">DevOps</td><td align="center">Docker, Kubernetes, IaC, CI/CD, monitoring and automation</td></tr>
+<tr><td align="center">Software Development</td><td align="center">DSA, OOP, REST APIs and problem-solving</td></tr>
+<tr><td align="center">Security</td><td align="center">Secure application development and infrastructure fundamentals</td></tr>
+<tr><td align="center">Professional Growth</td><td align="center">Building practical projects and strengthening engineering skills</td></tr>
 </tbody>
 </table>
 
@@ -197,54 +190,34 @@ Programming
 
 ### AWS Learning Badges
 
-<a href="https://images.credly.com/size/220x220/images/30816e43-2550-4e1c-be22-3f03c5573bb9/blob">
-&#x20; <img src="https://images.credly.com/size/220x220/images/30816e43-2550-4e1c-be22-3f03c5573bb9/blob" width="130" alt="AWS Cloud Quest Cloud Practitioner"/>
+<a href="https://www.credly.com/users/sasmita-biswal">
+  <img src="https://images.credly.com/size/220x220/images/30816e43-2550-4e1c-be22-3f03c5573bb9/blob" width="130" alt="AWS Cloud Quest Cloud Practitioner"/>
 </a>
-<a href="https://images.credly.com/size/160x160/images/e51a8579-188d-4363-8ed1-12ad164ef57b/blob">
-&#x20; <img src="https://images.credly.com/size/160x160/images/e51a8579-188d-4363-8ed1-12ad164ef57b/blob" width="130" alt="AWS Educate Introduction to Cloud 101"/>
+<a href="https://www.credly.com/users/sasmita-biswal">
+  <img src="https://images.credly.com/size/160x160/images/e51a8579-188d-4363-8ed1-12ad164ef57b/blob" width="130" alt="AWS Educate Introduction to Cloud 101"/>
 </a>
 
-</div>
-
-| Achievement                            | Issuing Organization |
-<div align="center">
+<p>
+<a href="https://www.credly.com/users/sasmita-biswal">View AWS credentials on Credly</a>
+</p>
 
 <table align="center">
 <thead>
 <tr>
-<th align="center">GATE DA Qualified</th>
-<th align="center">GATE</th>
+<th align="center">Achievement</th>
+<th align="center">Issuing Organization</th>
+<th align="center">Credential Link</th>
 </tr>
 </thead>
 <tbody>
-<tr>
-<td align="center">[Introduction to Machine Learning](https://www.linkedin.com/in/sasmita-biswal-5aa195294/details/certifications/)</td>
-<td align="center">NPTEL</td>
-</tr>
-<tr>
-<td align="center">Machine Learning Made Easy</td>
-<td align="center">LPU</td>
-</tr>
-<tr>
-<td align="center">Problem Solving (Basic)</td>
-<td align="center">HackerRank</td>
-</tr>
-<tr>
-<td align="center">Software Engineer Intern Certification</td>
-<td align="center">HackerRank</td>
-</tr>
-<tr>
-<td align="center">Networking Certification</td>
-<td align="center">Coursera</td>
-</tr>
-<tr>
-<td align="center">Introduction to Cloud 101</td>
-<td align="center">AWS Educate</td>
-</tr>
-<tr>
-<td align="center">Cloud Quest: Cloud Practitioner</td>
-<td align="center">AWS</td>
-</tr>
+<tr><td align="center">GATE DA Qualified</td><td align="center">GATE</td><td align="center">—</td></tr>
+<tr><td align="center">Introduction to Machine Learning</td><td align="center">NPTEL</td><td align="center"><a href="https://nptel.ac.in/">NPTEL certificate portal</a></td></tr>
+<tr><td align="center">Machine Learning Made Easy</td><td align="center">LPU</td><td align="center"><a href="https://ums.lpu.in/">LPU student portal</a></td></tr>
+<tr><td align="center">Problem Solving (Basic)</td><td align="center">HackerRank</td><td align="center"><a href="https://www.hackerrank.com/certificates">HackerRank certificates</a></td></tr>
+<tr><td align="center">Software Engineer Intern Certification</td><td align="center">HackerRank</td><td align="center"><a href="https://www.hackerrank.com/certificates">HackerRank certificates</a></td></tr>
+<tr><td align="center">Networking Certification</td><td align="center">Coursera</td><td align="center"><a href="https://www.coursera.org/account/accomplishments">Coursera accomplishments</a></td></tr>
+<tr><td align="center">Introduction to Cloud 101</td><td align="center">AWS Educate</td><td align="center"><a href="https://www.credly.com/users/sasmita-biswal">Credly profile</a></td></tr>
+<tr><td align="center">Cloud Quest: Cloud Practitioner</td><td align="center">AWS</td><td align="center"><a href="https://www.credly.com/users/sasmita-biswal">Credly profile</a></td></tr>
 </tbody>
 </table>
 
