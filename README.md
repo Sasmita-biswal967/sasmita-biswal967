@@ -21,14 +21,20 @@
 &#x20; <img src="https://img.shields.io/badge/GitHub-Follow%20Me-242938?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 <a href="https://www.linkedin.com/in/sasmita-biswal-5aa195294/">
-&#x20; <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
 <br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=Sasmita-biswal967&label=PROFILE+VIEWS&color=7AA2F7&style=for-the-badge" alt="Profile Views"/>
 <img src="https://img.shields.io/github/followers/Sasmita-biswal967?label=FOLLOWERS&style=for-the-badge&color=9ECE6A&logo=github" alt="GitHub Followers"/>
 <img src="https://img.shields.io/github/stars/Sasmita-biswal967/Sasmita-biswal967?label=PROFILE+REPO+STARS&style=for-the-badge&color=E0AF68&logo=github" alt="Profile Repository Stars"/>
+
+</div>
+
+<div align="center">
+
+> “Great engineering is a journey of curiosity, consistency, and continuous improvement —  
+> turning ideas into intelligent solutions that make a meaningful impact.”
 
 </div>
 
@@ -267,17 +273,25 @@ Problem Solving
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Sasmita-biswal967&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
+<a href="https://github.com/Sasmita-biswal967">
+  <img src="https://img.shields.io/github/followers/Sasmita-biswal967?label=Followers&style=for-the-badge&logo=github&color=7AA2F7" alt="GitHub Followers"/>
+</a>
+<a href="https://github.com/Sasmita-biswal967">
+  <img src="https://komarev.com/ghpvc/?username=Sasmita-biswal967&label=Profile%20Views&color=7AA2F7&style=for-the-badge" alt="Profile Views"/>
+</a>
+<a href="https://github.com/Sasmita-biswal967/Sasmita-biswal967">
+  <img src="https://img.shields.io/github/stars/Sasmita-biswal967/Sasmita-biswal967?style=for-the-badge&label=Profile%20Repo%20Stars&color=E0AF68" alt="Profile Repository Stars"/>
+</a>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sasmita-biswal967&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
-
-<br/>
+<br/><br/>
 
 <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=Sasmita-biswal967&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
 
-<br/>
+<br/><br/>
 
-<img width="90%" src="https://github-profile-trophy.vercel.app/?username=Sasmita-biswal967&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies"/>
+<a href="https://github.com/Sasmita-biswal967?tab=repositories">
+  <img src="https://img.shields.io/github/languages/count/Sasmita-biswal967/Sasmita-biswal967?style=for-the-badge&label=Languages%20Used&color=BB9AF7" alt="Languages Used"/>
+</a>
 
 </div>
 
