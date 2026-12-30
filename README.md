@@ -34,11 +34,11 @@
 
 </div>
 
+
 ---
 
-## 👨‍💻 About Me
 
-I'm a Computer Science Engineering student specializing in **Artificial Intelligence and Machine Learning**, with minors in **Cloud & DevOps and Cybersecurity**.
+I'm a Computer Science & Engineering student specializing in **Artificial Intelligence and Machine Learning**, with minor in **Cloud & DevOps**.
 
 I enjoy combining intelligent systems with practical software engineering to build useful, scalable, and reliable applications.
 
@@ -46,7 +46,7 @@ I enjoy combining intelligent systems with practical software engineering to bui
 - ☁️ Developing skills in AWS, Cloud Infrastructure and DevOps automation.
 - 💻 Strengthening Data Structures, Algorithms and software engineering fundamentals.
 - 🔐 Interested in secure systems, infrastructure and application development.
-- 🎓 GATE Qualified.
+- 🎓 GATE DA 2026 Qualified.
 - 🚀 Focused on continuous learning and engineering real-world solutions.
 
 ---
